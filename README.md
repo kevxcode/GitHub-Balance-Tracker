@@ -1,8 +1,8 @@
 # GitHub Balance Tracker
 
-A daily visual diary of the GitWorth displays for both GitHub accounts.
+A daily visual log of the GitWorth estimates for both GitHub accounts.
 
-## Day 1 – 19.12.2026
+## Day 1 – December 19, 2026
 
 | @kevxcode | @kevindepro10-cool |
 |:---:|:---:|
@@ -10,7 +10,7 @@ A daily visual diary of the GitWorth displays for both GitHub accounts.
 | **$7,088** | **$16,410** |
 | 0.5% of torvalds | 1.2% of torvalds |
 
-### Total balance – Day 1
+### Combined value – Day 1
 
 **$7,088 + $16,410 = $23,498**
 
@@ -18,7 +18,17 @@ A daily visual diary of the GitWorth displays for both GitHub accounts.
 
 ## Day 2
 
-*No screenshots added yet.*
+| @kevxcode | @kevindepro10-cool |
+|:---:|:---:|
+| ![Day 2 – @kevxcode](assets/Tag_2/Tag_2_kevxcode.png) | ![Day 2 – @kevindepro10-cool](assets/Tag_2/Tag_2_kevindepro10-cool.png) |
+| **$10,475** | **$17,338** |
+| 0.8% of torvalds | 1.3% of torvalds |
+
+### Combined value – Day 2
+
+**$10,475 + $17,338 = $27,813**
+
+---
 
 ## Day 3
 
@@ -28,11 +38,11 @@ A daily visual diary of the GitWorth displays for both GitHub accounts.
 
 ## Adding more days
 
-For each new day, create a folder `assets/Tag_X/` and save both screenshots in it. Then add the table under a new day heading:
+For each new day, create a folder named `assets/Tag_X/` and save both screenshots inside it. Then add a new section below the previous day using this table format:
 
 | @kevxcode | @kevindepro10-cool |
 |:---:|:---:|
 | ![Day X – @kevxcode](assets/Tag_X/Tag_X_kevxcode.png) | ![Day X – @kevindepro10-cool](assets/Tag_X/Tag_X_kevindepro10-cool.png) |
 | **$…** | **$…** |
 
-> **Note:** The dollar amounts are the GitWorth estimates shown in the screenshots. They are not a confirmed account balance and not an actually realizable market value.
+> **Note:** The dollar amounts are GitWorth estimates displayed in the screenshots. They are not confirmed account balances or actualizable market values.
