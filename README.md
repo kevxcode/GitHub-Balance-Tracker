@@ -32,7 +32,15 @@ A daily visual log of the GitWorth estimates for both GitHub accounts.
 
 ## Day 3
 
-*No screenshots added yet.*
+| @kevxcode | @kevindepro10-cool |
+|:---:|:---:|
+| ![Day 3 – @kevxcode](assets/Tag_3/Tag_3_kevxcode.png) | ![Day 3 – @kevindepro10-cool](assets/Tag_3/Tag_3_kevindepro10-cool.png) |
+| **$10,761** | **$17,338** |
+| 0.8% of torvalds | 1.3% of torvalds |
+
+### Combined value – Day 3
+
+**$10,761 + $17,338 = $28,099**
 
 ---
 
