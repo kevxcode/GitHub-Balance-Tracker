@@ -1,0 +1,12 @@
+{
+  "name": "github-balance-tracker",
+  "private": true,
+  "type": "module",
+  "description": "Daily GitWorth snapshot logger for @kevxcode and @kevindepro10-cool",
+  "scripts": {
+    "capture": "node scripts/capture_cards.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

@@ -75,10 +75,11 @@
 - **Source:** the GitWorth estimate shown for each account, as captured in the daily screenshots ([GitWorth](https://my.gitworth.workers.dev)).
 - **Cadence:** one snapshot per day, stored in `assets/Tag_<day>/` with one PNG per account.
 - **Combined value:** the two account estimates added together for a single running total.
+- **Automation:** a GitHub Actions workflow runs every day, downloads both GitWorth cards, appends the new day to this log, and refreshes the overview chart.
 
 ## Adding more days
 
-For each new day, create a folder named `assets/Tag_X/` using the next day number, and save both screenshots inside it as `Tag_X_kevxcode.png` and `Tag_X_kevindepro10-cool.png`. Then add a new section above this one:
+The daily workflow adds each new day automatically. To add or backfill a day manually, create a folder named `assets/Tag_X/` using the next day number, save both screenshots inside it as `Tag_X_kevxcode.png` and `Tag_X_kevindepro10-cool.png`, then add a new section above this one:
 
 ~~~markdown
 ### Day X — Month DD, YYYY
@@ -98,6 +99,15 @@ For each new day, create a folder named `assets/Tag_X/` using the next day numbe
 assets/
   Tag_1/ … Tag_5/      daily screenshots, one per account
   overview.svg         combined-value chart used at the top
+data/
+  history.json         recorded values for every day
+scripts/
+  add_day.py           adds the next day (cards, README, history, chart)
+  capture_cards.mjs    downloads the GitWorth cards via Playwright
+  overview.py          regenerates overview.svg from history.json
+  fonts/               embedded fonts for the overview chart
+.github/workflows/
+  daily-entry.yml      scheduled daily GitHub Actions workflow
 README.md              this log
 website.txt            link to GitWorth
 ```
