@@ -2,8 +2,8 @@
 """Add the next daily GitWorth entry to the GitHub Balance Tracker.
 
 Downloads the current GitWorth cards for both accounts, stores them in
-assets/Tag_<N>/, appends the new day to data/history.json, updates README.md
-and regenerates assets/overview.svg.
+assets/Tag_<N>/, appends the new day to data/history.json, updates README.md,
+regenerates assets/overview.svg and rebuilds the GitHub Pages dashboard in docs/.
 """
 from __future__ import annotations
 
@@ -32,6 +32,7 @@ MONTHS = (
 )
 
 sys.path.insert(0, str(SCRIPTS))
+from dashboard import write_dashboard  # noqa: E402
 from overview import render_overview  # noqa: E402
 
 
@@ -264,6 +265,7 @@ def main() -> int:
         )
         README_PATH.write_text(new_readme, encoding="utf-8", newline="\n")
         OVERVIEW_PATH.write_text(new_svg, encoding="utf-8", newline="\n")
+        write_dashboard(new_history)
 
     k = new_values["kevxcode"]["total"]
     c = new_values["kevindepro10-cool"]["total"]

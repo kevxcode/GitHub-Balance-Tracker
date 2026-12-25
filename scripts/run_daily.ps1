@@ -44,7 +44,7 @@ if (Test-Path -LiteralPath $statusFile) {
 }
 
 if ($changed) {
-    & $git add -- README.md assets data
+    & $git add -- README.md assets data docs
     if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
     & $git diff --cached --quiet
     if ($LASTEXITCODE -ne 0) {

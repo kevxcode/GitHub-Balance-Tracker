@@ -7,6 +7,8 @@
 > [!NOTE]
 > The dollar amounts are GitWorth estimates displayed in the screenshots. They are not confirmed account balances or realizable market values.
 
+**Live dashboard:** [kevxcode.github.io/GitHub-Balance-Tracker](https://kevxcode.github.io/GitHub-Balance-Tracker/) — interactive chart, day-by-day comparison, full ledger and snapshot archive.
+
 ## At a glance
 
 | Snapshot | @kevxcode | @kevindepro10-cool | Combined |
@@ -75,7 +77,8 @@
 - **Source:** the GitWorth estimate shown for each account, as captured in the daily screenshots ([GitWorth](https://my.gitworth.workers.dev)).
 - **Cadence:** one snapshot per day, stored in `assets/Tag_<day>/` with one PNG per account.
 - **Combined value:** the two account estimates added together for a single running total.
-- **Automation:** a scheduled OpenCode automation runs daily, downloads both GitWorth cards, adds one new day per calendar day (in Europe/Berlin time) to this log, and refreshes the overview chart.
+- **Automation:** a scheduled OpenCode automation runs daily, downloads both GitWorth cards, adds one new day per calendar day (in Europe/Berlin time) to this log, refreshes the overview chart and rebuilds the dashboard in `docs/`.
+- **Dashboard:** `docs/index.html` is a self-contained page generated from `data/history.json`; a GitHub Actions workflow (`.github/workflows/pages.yml`) publishes it to GitHub Pages on every push to `main`.
 
 ## Adding more days
 
@@ -96,17 +99,24 @@ The scheduled automation adds each new day automatically. To add or backfill a d
 ## Repository layout
 
 ```text
+.github/
+  workflows/pages.yml   deploys docs/ + assets/ to GitHub Pages
 assets/
   Tag_1/ … Tag_5/      daily screenshots, one per account
   overview.svg         combined-value chart used at the top
 data/
   history.json         recorded values for every day
+docs/
+  index.html           interactive dashboard (generated from history.json)
+  data/history.json    live data copy served with the dashboard
 scripts/
-  add_day.py           adds the next day (cards, README, history, chart)
+  add_day.py           adds the next day (cards, README, history, chart, dashboard)
   capture_cards.mjs    downloads the GitWorth cards via Playwright
+  dashboard.py         renders docs/index.html from history.json
+  dashboard_template.html  dashboard markup, styles and chart script
   overview.py          regenerates overview.svg from history.json
   run_daily.ps1        scheduled runner used by the automation (entry, commit, push)
-  fonts/               embedded fonts for the overview chart
+  fonts/               embedded fonts for the overview chart and dashboard
 README.md              this log
 website.txt            link to GitWorth
 ```
