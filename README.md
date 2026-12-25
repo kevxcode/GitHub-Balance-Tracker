@@ -1,70 +1,94 @@
-# GitHub Balance Tracker
+<div align="center">
+  <img src="assets/overview.svg" width="100%" alt="GitHub Balance Tracker — balance ledger for @kevxcode and @kevindepro10-cool. Combined GitWorth estimate: $23,498 on Day 1, $27,813 on Day 2, $28,099 on Day 3 and Day 4. Day 4: @kevxcode $10,761, @kevindepro10-cool $17,338. Estimates only." />
+</div>
 
-A daily visual log of the GitWorth estimates for both GitHub accounts.
+**GitHub Balance Tracker** is a daily visual log of the GitWorth estimates shown for two GitHub accounts — **@kevxcode** and **@kevindepro10-cool** — captured as screenshots and summed up day by day.
 
-## Day 1 – December 19, 2026
+> [!NOTE]
+> The dollar amounts are GitWorth estimates displayed in the screenshots. They are not confirmed account balances or realizable market values.
+
+## At a glance
+
+| Snapshot | @kevxcode | @kevindepro10-cool | Combined |
+| :--- | ---: | ---: | ---: |
+| **Day 1 — December 19, 2026** | $7,088 | $16,410 | $23,498 |
+| **Day 2** | $10,475 | $17,338 | $27,813 |
+| **Day 3** | $10,761 | $17,338 | $28,099 |
+| **Day 4** | $10,761 | $17,338 | $28,099 |
+| **Change, Day 1 → Day 4** | **+$3,673** | **+$928** | **+$4,601 (+19.6%)** |
+
+## Daily log
+
+### Day 1 — December 19, 2026
 
 | @kevxcode | @kevindepro10-cool |
 |:---:|:---:|
-| ![Day 1 – @kevxcode](assets/Tag_1/Tag_1_kevxcode.png) | ![Day 1 – @kevindepro10-cool](assets/Tag_1/Tag_1_kevindepro10-cool.png) |
+| ![Day 1 — @kevxcode: $7,088, 0.5% of torvalds](assets/Tag_1/Tag_1_kevxcode.png) | ![Day 1 — @kevindepro10-cool: $16,410, 1.2% of torvalds](assets/Tag_1/Tag_1_kevindepro10-cool.png) |
 | **$7,088** | **$16,410** |
 | 0.5% of torvalds | 1.2% of torvalds |
 
-### Combined value – Day 1
+**Combined value — Day 1:** $7,088 + $16,410 = **$23,498**
 
-**$7,088 + $16,410 = $23,498**
-
----
-
-## Day 2
+### Day 2
 
 | @kevxcode | @kevindepro10-cool |
 |:---:|:---:|
-| ![Day 2 – @kevxcode](assets/Tag_2/Tag_2_kevxcode.png) | ![Day 2 – @kevindepro10-cool](assets/Tag_2/Tag_2_kevindepro10-cool.png) |
+| ![Day 2 — @kevxcode: $10,475, 0.8% of torvalds](assets/Tag_2/Tag_2_kevxcode.png) | ![Day 2 — @kevindepro10-cool: $17,338, 1.3% of torvalds](assets/Tag_2/Tag_2_kevindepro10-cool.png) |
 | **$10,475** | **$17,338** |
 | 0.8% of torvalds | 1.3% of torvalds |
 
-### Combined value – Day 2
+**Combined value — Day 2:** $10,475 + $17,338 = **$27,813** *(up $4,315 from Day 1)*
 
-**$10,475 + $17,338 = $27,813**
-
----
-
-## Day 3
+### Day 3
 
 | @kevxcode | @kevindepro10-cool |
 |:---:|:---:|
-| ![Day 3 – @kevxcode](assets/Tag_3/Tag_3_kevxcode.png) | ![Day 3 – @kevindepro10-cool](assets/Tag_3/Tag_3_kevindepro10-cool.png) |
+| ![Day 3 — @kevxcode: $10,761, 0.8% of torvalds](assets/Tag_3/Tag_3_kevxcode.png) | ![Day 3 — @kevindepro10-cool: $17,338, 1.3% of torvalds](assets/Tag_3/Tag_3_kevindepro10-cool.png) |
 | **$10,761** | **$17,338** |
 | 0.8% of torvalds | 1.3% of torvalds |
 
-### Combined value – Day 3
+**Combined value — Day 3:** $10,761 + $17,338 = **$28,099** *(up $286 from Day 2)*
 
-**$10,761 + $17,338 = $28,099**
-
----
-
-## Day 4
+### Day 4
 
 | @kevxcode | @kevindepro10-cool |
 |:---:|:---:|
-| ![Day 4 – @kevxcode](assets/Tag_4/Tag_4_kevxcode.png) | ![Day 4 – @kevindepro10-cool](assets/Tag_4/Tag_4_kevindepro10-cool.png) |
+| ![Day 4 — @kevxcode: $10,761, 0.8% of torvalds](assets/Tag_4/Tag_4_kevxcode.png) | ![Day 4 — @kevindepro10-cool: $17,338, 1.3% of torvalds](assets/Tag_4/Tag_4_kevindepro10-cool.png) |
 | **$10,761** | **$17,338** |
 | 0.8% of torvalds | 1.3% of torvalds |
 
-### Combined value – Day 4
+**Combined value — Day 4:** $10,761 + $17,338 = **$28,099** *(unchanged from Day 3)*
 
-**$10,761 + $17,338 = $28,099**
+## How it works
 
----
+- **Source:** the GitWorth estimate shown for each account, as captured in the daily screenshots ([GitWorth](https://my.gitworth.workers.dev)).
+- **Cadence:** one snapshot per day, stored in `assets/Tag_<day>/` with one PNG per account.
+- **Combined value:** the two account estimates added together for a single running total.
 
 ## Adding more days
 
-For each new day, create a folder named `assets/Tag_X/` and save both screenshots inside it. Then add a new section below the previous day using this table format:
+For each new day, create a folder named `assets/Tag_X/` using the next day number, and save both screenshots inside it as `Tag_X_kevxcode.png` and `Tag_X_kevindepro10-cool.png`. Then add a new section above this one:
+
+~~~markdown
+### Day X — Month DD, YYYY
 
 | @kevxcode | @kevindepro10-cool |
 |:---:|:---:|
-| ![Day X – @kevxcode](assets/Tag_X/Tag_X_kevxcode.png) | ![Day X – @kevindepro10-cool](assets/Tag_X/Tag_X_kevindepro10-cool.png) |
-| **$…** | **$…** |
+| ![Day X — @kevxcode: $., .% of torvalds](assets/Tag_X/Tag_X_kevxcode.png) | ![Day X — @kevindepro10-cool: $., .% of torvalds](assets/Tag_X/Tag_X_kevindepro10-cool.png) |
+| **$.** | **$.** |
+| .% of torvalds | .% of torvalds |
 
-> **Note:** The dollar amounts are GitWorth estimates displayed in the screenshots. They are not confirmed account balances or actualizable market values.
+**Combined value — Day X:** $. + $. = **$.**
+~~~
+
+## Repository layout
+
+```text
+assets/
+  Tag_1/ … Tag_4/      daily screenshots, one per account
+  overview.svg         combined-value chart used at the top
+README.md              this log
+website.txt            link to GitWorth
+```
+
+<div align="center"><sub>GitHub Balance Tracker · maintained by <a href="https://github.com/kevxcode">@kevxcode</a> · estimates only</sub></div>
