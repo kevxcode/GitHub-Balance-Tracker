@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/overview.svg" width="100%" alt="GitHub Balance Tracker — balance ledger for @kevxcode and @kevindepro10-cool. Combined GitWorth estimate: $23,498 on Day 1, $27,813 on Day 2, $28,099 on Day 3 and Day 4. Day 4: @kevxcode $10,761, @kevindepro10-cool $17,338. Estimates only." />
+  <img src="assets/overview.svg" width="100%" alt="GitHub Balance Tracker — balance ledger for @kevxcode and @kevindepro10-cool. Combined GitWorth estimate: $23,498 on Day 1, $27,813 on Day 2, $28,099 on Day 3 and Day 4, $30,210 on Day 5. Day 5: @kevxcode $12,600, @kevindepro10-cool $17,610. Estimates only." />
 </div>
 
 **GitHub Balance Tracker** is a daily visual log of the GitWorth estimates shown for two GitHub accounts — **@kevxcode** and **@kevindepro10-cool** — captured as screenshots and summed up day by day.
@@ -15,7 +15,8 @@
 | **Day 2** | $10,475 | $17,338 | $27,813 |
 | **Day 3** | $10,761 | $17,338 | $28,099 |
 | **Day 4** | $10,761 | $17,338 | $28,099 |
-| **Change, Day 1 → Day 4** | **+$3,673** | **+$928** | **+$4,601 (+19.6%)** |
+| **Day 5** | $12,600 | $17,610 | $30,210 |
+| **Change, Day 1 → Day 5** | **+$5,512** | **+$1,200** | **+$6,712 (+28.6%)** |
 
 ## Daily log
 
@@ -59,6 +60,16 @@
 
 **Combined value — Day 4:** $10,761 + $17,338 = **$28,099** *(unchanged from Day 3)*
 
+### Day 5
+
+| @kevxcode | @kevindepro10-cool |
+|:---:|:---:|
+| ![Day 5 — @kevxcode: $12,600, 0.9% of torvalds](assets/Tag_5/Tag_5_kevxcode.png) | ![Day 5 — @kevindepro10-cool: $17,610, 1.3% of torvalds](assets/Tag_5/Tag_5_kevindepro10-cool.png) |
+| **$12,600** | **$17,610** |
+| 0.9% of torvalds | 1.3% of torvalds |
+
+**Combined value — Day 5:** $12,600 + $17,610 = **$30,210** *(up $2,111 from Day 4)*
+
 ## How it works
 
 - **Source:** the GitWorth estimate shown for each account, as captured in the daily screenshots ([GitWorth](https://my.gitworth.workers.dev)).
@@ -85,7 +96,7 @@ For each new day, create a folder named `assets/Tag_X/` using the next day numbe
 
 ```text
 assets/
-  Tag_1/ … Tag_4/      daily screenshots, one per account
+  Tag_1/ … Tag_5/      daily screenshots, one per account
   overview.svg         combined-value chart used at the top
 README.md              this log
 website.txt            link to GitWorth
