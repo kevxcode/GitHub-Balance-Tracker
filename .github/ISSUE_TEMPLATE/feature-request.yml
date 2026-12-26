@@ -1,0 +1,44 @@
+name: Suggest an improvement
+description: Propose a new feature or improvement for the tracker, dashboard, or docs
+title: "[Feature] <short description>"
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement! Please read the [contributing guide](https://github.com/kevxcode/GitHub-Balance-Tracker/blob/main/CONTRIBUTING.md) first. This project records historical GitWorth estimates and does not provide financial advice.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or motivation
+      description: What problem would this solve, or what is hard to do today?
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What would you like to happen?
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or additional context
+      description: Optional — other approaches, mockups, or examples.
+      render: text
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and this idea is not already suggested.
+          required: true
+        - label: I agree to follow the project's Code of Conduct.
+          required: true

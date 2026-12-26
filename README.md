@@ -132,4 +132,12 @@ README.md              this log
 website.txt            link to GitWorth
 ```
 
+## Contributing
+
+Bug reports, improvements, and accessibility fixes are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) for local setup and guidelines, and follow the [Code of Conduct](CODE_OF_CONDUCT.md). Found a security issue? See [SECURITY.md](SECURITY.md). For an accessibility barrier, see [ACCESSIBILITY.md](ACCESSIBILITY.md).
+
+## License
+
+Released under the [MIT License](LICENSE).
+
 <div align="center"><sub>GitHub Balance Tracker · maintained by <a href="https://github.com/kevxcode">@kevxcode</a> · estimates only</sub></div>
