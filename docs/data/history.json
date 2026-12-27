@@ -87,6 +87,20 @@
           "percent": "1.3%"
         }
       }
+    },
+    {
+      "day": 7,
+      "date": "2026-12-27",
+      "values": {
+        "kevxcode": {
+          "total": 14042,
+          "percent": "1.0%"
+        },
+        "kevindepro10-cool": {
+          "total": 17610,
+          "percent": "1.3%"
+        }
+      }
     }
   ]
 }
