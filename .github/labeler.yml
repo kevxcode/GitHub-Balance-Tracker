@@ -1,0 +1,32 @@
+documentation:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "**/*.md"
+
+website:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "docs/**"
+          - "assets/**"
+
+data:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "data/**"
+
+scripts:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "scripts/**"
+
+github-actions:
+  - changed-files:
+      - any-glob-to-any-file:
+          - ".github/**"
+
+dependencies:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "package.json"
+          - "package-lock.json"
+          - "requirements.txt"
