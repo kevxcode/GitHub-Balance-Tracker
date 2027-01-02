@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/overview.svg" width="100%" alt="GitHub Balance Tracker — balance ledger for @kevxcode and @kevindepro10-cool. Combined GitWorth estimate: $23,498 on Day 1, $27,813 on Day 2, $28,099 on Day 3 and Day 4, $30,210 on Day 5 and Day 6, $31,652 on Day 7, $34,611 on Day 8, $36,961 on Day 9 and Day 10, $39,453 on Day 11, $40,802 on Day 12. Day 12: @kevxcode $23,192, @kevindepro10-cool $17,610. Estimates only." />
+  <img src="assets/overview.svg" width="100%" alt="GitHub Balance Tracker — balance ledger for @kevxcode and @kevindepro10-cool. Combined GitWorth estimate: $23,498 on Day 1, $27,813 on Day 2, $28,099 on Day 3 and Day 4, $30,210 on Day 5 and Day 6, $31,652 on Day 7, $34,611 on Day 8, $36,961 on Day 9 and Day 10, $39,453 on Day 11, $40,802 on Day 12, $42,179 on Day 13. Day 13: @kevxcode $24,569, @kevindepro10-cool $17,610. Estimates only." />
 </div>
 
 **GitHub Balance Tracker** is a daily visual log of the GitWorth estimates shown for two GitHub accounts — **@kevxcode** and **@kevindepro10-cool** — captured as screenshots and summed up day by day.
@@ -25,7 +25,8 @@
 | **Day 10** | $19,351 | $17,610 | $36,961 |
 | **Day 11** | $21,843 | $17,610 | $39,453 |
 | **Day 12** | $23,192 | $17,610 | $40,802 |
-| **Change, Day 1 → Day 12** | **+$16,104** | **+$1,200** | **+$17,304 (+73.6%)** |
+| **Day 13** | $24,569 | $17,610 | $42,179 |
+| **Change, Day 1 → Day 13** | **+$17,481** | **+$1,200** | **+$18,681 (+79.5%)** |
 
 ## Daily log
 
@@ -149,6 +150,16 @@
 
 **Combined value — Day 12:** $23,192 + $17,610 = **$40,802** *(up $1,349 from Day 11)*
 
+### Day 13
+
+| @kevxcode | @kevindepro10-cool |
+|:---:|:---:|
+| ![Day 13 — @kevxcode: $24,569, 1.8% of torvalds](assets/Tag_13/Tag_13_kevxcode.png) | ![Day 13 — @kevindepro10-cool: $17,610, 1.3% of torvalds](assets/Tag_13/Tag_13_kevindepro10-cool.png) |
+| **$24,569** | **$17,610** |
+| 1.8% of torvalds | 1.3% of torvalds |
+
+**Combined value — Day 13:** $24,569 + $17,610 = **$42,179** *(up $1,377 from Day 12)*
+
 ## How it works
 
 - **Source:** the GitWorth estimate shown for each account, as captured in the daily screenshots ([GitWorth](https://my.gitworth.workers.dev)).
@@ -179,7 +190,7 @@ The scheduled automation adds each new day automatically. To add or backfill a d
 .github/
   workflows/pages.yml   deploys docs/ + assets/ to GitHub Pages
 assets/
-  Tag_1/ … Tag_12/      daily screenshots, one per account
+  Tag_1/ … Tag_13/      daily screenshots, one per account
   overview.svg         combined-value chart used at the top
 data/
   history.json         recorded values for every day
